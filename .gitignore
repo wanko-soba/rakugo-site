@@ -1,0 +1,6 @@
+# macOS が自動で作るファイル
+.DS_Store
+
+# エディタの設定
+.vscode/
+.idea/

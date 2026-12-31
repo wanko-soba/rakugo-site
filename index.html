@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>時そば｜ひとり寄席</title>
+  <meta name="description" content="古典落語「時そば」を読んで、勘定のごまかしを自分で試せるページです。">
+  <link rel="icon" href="coin.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Potta+One&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="stage">
+    <h1 class="mekuri">時そば</h1>
+    <img class="hanashika" src="hanashika.svg" alt="座布団に座って話す落語家" width="480" height="420">
+    <div class="intro">
+      <p>えー、一席おつきあいを願います。<br>そば代をたった一文ごまかすために、全力を出した男たちの噺です。</p>
+      <a class="button" href="#story">噺を聞く</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="story" id="story">
+      <h2>一人目の男</h2>
+      <p class="narration">寒い冬の夜ふけ。屋台のそば屋に、やけに調子のいい男がやってきます。</p>
+      <div class="line guest"><img src="kyaku.svg" alt="客" width="88" height="88"><p>いい丼だねえ。箸は割り箸、つゆはかつおが利いてる。そばは細くて、ちくわは厚い！</p></div>
+      <div class="line cook"><img src="sobaya.svg" alt="そば屋" width="88" height="88"><p>へへ、ありがとうございます。十六文いただきます。</p></div>
+      <div class="line guest"><img src="kyaku.svg" alt="客" width="88" height="88"><p>小銭だから手を出しとくれ。ひい、ふう、みい、よう、いつ、むう、なな、やあ……いま何刻だい？</p></div>
+      <div class="line cook"><img src="sobaya.svg" alt="そば屋" width="88" height="88"><p>へい、九つで。</p></div>
+      <div class="line guest"><img src="kyaku.svg" alt="客" width="88" height="88"><p>とお、十一、十二、十三、十四、十五、十六。ごちそうさん！</p></div>
+      <p class="narration">九つ目を、そば屋に言わせた。これで一文の得。</p>
+
+      <h2>二人目の男</h2>
+      <p class="narration">これを陰で見ていた男。「おれもやろう」と、次の日、うれしくて早めに家を出ました。</p>
+      <div class="line guest"><img src="kyaku.svg" alt="客" width="88" height="88"><p>いい丼……欠けてるね。箸は……使ったあとだ。そばは太い。ちくわは……これ、麩だな。</p></div>
+      <div class="line cook"><img src="sobaya.svg" alt="そば屋" width="88" height="88"><p>十六文いただきます。</p></div>
+      <div class="line guest"><img src="kyaku.svg" alt="客" width="88" height="88"><p>待ってました！ ひい、ふう、みい、よう、いつ、むう、なな、やあ……いま何刻だい？</p></div>
+      <div class="line cook"><img src="sobaya.svg" alt="そば屋" width="88" height="88"><p>へい、四つで。</p></div>
+      <div class="line guest"><img src="kyaku.svg" alt="客" width="88" height="88"><p>いつ、むう、なな、やあ……</p></div>
+    </section>
+
+    <section class="game" id="game" aria-labelledby="game-title">
+      <div class="game-inner">
+        <h2 id="game-title">あなたも払ってみる</h2>
+        <p>そば代は十六文。途中で一度だけ、時刻を聞けます。</p>
+
+        <fieldset>
+          <legend>屋台に行く時刻</legend>
+          <label><input type="radio" name="hour" value="9" checked> 九つ（真夜中ごろ）</label>
+          <label><input type="radio" name="hour" value="4"> 四つ（夜10時ごろ）</label>
+        </fieldset>
+
+        <div class="counter">
+          <img src="soba.svg" alt="湯気の立つかけそば" width="240" height="200">
+          <div>
+            <p class="voice" id="voice" aria-live="polite">「へい、十六文いただきます」</p>
+            <div class="coins" id="coins" role="img" aria-label="出したお金 0文"></div>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button class="button" id="pay" type="button">一文出す</button>
+          <button class="button ask" id="ask" type="button">いま何刻だい？</button>
+          <button class="reset" id="reset" type="button">最初から</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="notes">
+      <h2>なぜ四つだと損をするのか</h2>
+      <p>江戸の時刻は、真夜中の「九つ」から八つ、七つ、六つ、五つ、四つと数が減り、また九つに戻ります。つまり九つのすぐ前は「四つ」。</p>
+      <p>八まで数えて「九つ」と言われれば、次は十。一文浮きます。ところが「四つ」と言われると、次は五から数え直し。四文よけいに払うはめになります。</p>
+    </section>
+  </main>
+
+  <footer><p>お後がよろしいようで。</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
